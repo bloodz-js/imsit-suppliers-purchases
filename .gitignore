@@ -1,0 +1,19 @@
+# Java / Maven
+target/
+*.class
+*.jar
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Local configuration and credentials
+.env
+.env.*
+
+# Practice documents and materials: keep the repository limited to app code
+finals/
+Materials/
+Screenshots/
+Инструкция.md
